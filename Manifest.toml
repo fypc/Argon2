@@ -1,0 +1,10 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.0"
+manifest_format = "2.0"
+project_hash = "bb3c5963ef2798428b3fa77233b9d3491683f872"
+
+[[deps.Argon2]]
+path = "."
+uuid = "d0b8aacb-a1ca-4807-a7a0-0a65b3233cb0"
+version = "0.1.0"

@@ -1,0 +1,12 @@
+name = "Argon2"
+uuid = "d0b8aacb-a1ca-4807-a7a0-0a65b3233cb0"
+version = "0.1.0"
+authors = ["FYP <fyp1534@gmail.com>"]
+
+[deps]
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
