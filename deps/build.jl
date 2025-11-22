@@ -1,5 +1,3 @@
-using Pkg
-
 const depsdir = @__DIR__
 const srcdir = joinpath(depsdir, "argon2-src")
 const builddir = joinpath(depsdir, "usr")
@@ -7,6 +5,12 @@ const libdir = joinpath(builddir, "lib")
 
 # Create directories
 mkpath(libdir)
+
+# Clone argon2 source if not present
+if !isdir(srcdir)
+    println("Cloning Argon2 source code...")
+    run(`git clone https://github.com/P-H-C/phc-winner-argon2.git $srcdir`)
+end
 
 # Build the library
 cd(srcdir) do
