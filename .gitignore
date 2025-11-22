@@ -1,0 +1,14 @@
+# Build artifacts
+deps/argon2-src/
+deps/usr/
+deps/deps.jl
+Manifest.toml
+
+# Julia compiled files
+*.ji
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# macOS
+.DS_Store
